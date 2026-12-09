@@ -1,7 +1,7 @@
 # ktc-ktlint
 
 A standalone local [Kotlin Toolchain](https://github.com/JetBrains/kotlin-toolchain)
-plugin for ktlint 1.8.0. Pinned and tested with Kotlin Toolchain **0.13.0**.
+plugin for ktlint 1.8.0. Pinned and tested with Kotlin Toolchain **0.14.1**.
 Includes a real consumer example, a reusable module template, and producer metadata
 for source-based plugin installers. This is an independent repository.
 
@@ -127,7 +127,7 @@ Dependabot tracks action updates. Local verification is recorded in
 - [ktlint 1.8.0 release](https://github.com/ktlint/ktlint/releases/tag/1.8.0)
 - [ktlint rule engine API at the pinned tag](https://github.com/ktlint/ktlint/blob/1.8.0/ktlint-rule-engine/src/main/kotlin/com/pinterest/ktlint/rule/engine/api/KtLintRuleEngine.kt)
 - [ktlint configuration](https://pinterest.github.io/ktlint/1.8.0/rules/configuration-ktlint/)
-- [Toolchain 0.13.0](https://github.com/JetBrains/kotlin-toolchain/tree/v0.13.0)
+- [Toolchain 0.14.1](https://github.com/JetBrains/kotlin-toolchain/tree/v0.14.1)
 
 Apache-2.0; see [LICENSE](LICENSE). Upstream dependencies retain their own licenses.
 
