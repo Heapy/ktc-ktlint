@@ -1,7 +1,7 @@
 # ktc-ktlint
 
 A standalone local [Kotlin Toolchain](https://github.com/JetBrains/kotlin-toolchain)
-plugin for ktlint 1.8.0. Pinned and tested with Kotlin Toolchain **0.14.1**.
+plugin for ktlint 1.8.0. Tested with Kotlin Toolchain **0.14.1 and 0.15.0**.
 Includes a real consumer example, a reusable module template, and producer metadata
 for source-based plugin installers. This is an independent repository.
 
@@ -22,17 +22,19 @@ on formatting conventions.
 
 ## Install in another project
 
+Use `ktc-plugins` 0.4.0 or later to read the tested toolchain versions.
+
 From your consumer project, use the [ktc-plugins installer](https://github.com/Heapy/ktc-plugins):
 
 ```sh
-./ktc-plugins add Heapy/ktc-ktlint --branch main --enable-in app
+./ktc-plugins add Heapy/ktc-ktlint --tag v0.1.1 --enable-in app
 ```
 
 Replace `app` with your consumer module path. The root [`ktc-plugin.yaml`](ktc-plugin.yaml)
 declares selector `ktlint`, module `plugins/ktlint`, and `LICENSE`; the installer registers
 and enables the plugin automatically. Commit the generated manifest, lockfile, and vendored
 sources. The lockfile pins the resolved commit; use `--commit <full-40-character-SHA>`
-instead of `--branch main` to select a specific revision. Templates are copied separately.
+instead of `--tag v0.1.1` to select a specific revision. Templates are copied separately.
 
 For manual installation:
 
@@ -127,7 +129,7 @@ Dependabot tracks action updates. Local verification is recorded in
 - [ktlint 1.8.0 release](https://github.com/ktlint/ktlint/releases/tag/1.8.0)
 - [ktlint rule engine API at the pinned tag](https://github.com/ktlint/ktlint/blob/1.8.0/ktlint-rule-engine/src/main/kotlin/com/pinterest/ktlint/rule/engine/api/KtLintRuleEngine.kt)
 - [ktlint configuration](https://pinterest.github.io/ktlint/1.8.0/rules/configuration-ktlint/)
-- [Toolchain 0.14.1](https://github.com/JetBrains/kotlin-toolchain/tree/v0.14.1)
+- [Toolchain 0.15.0](https://github.com/JetBrains/kotlin-toolchain/tree/v0.15.0)
 
 Apache-2.0; see [LICENSE](LICENSE). Upstream dependencies retain their own licenses.
 
